@@ -11,5 +11,5 @@ This project demonstrates how to:
 - Train a time-series model to predict future NAV or percentage growth.
 - Visualize results and evaluate model performance.
 
-## 🗂️ Project Structure
+## 🗂️ Project Structure.
 
